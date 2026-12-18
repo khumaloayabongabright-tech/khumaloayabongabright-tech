@@ -7,7 +7,10 @@ I'm an ICT student at Durban University of Technology (DUT), interested in using
 I'm currently developing my practical skills in data analytics, business intelligence, and reporting through hands-on projects.
 
 ## Technical Skills
-
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 - **Programming:** Python
 - **Databases:** SQL Server
 - **Data Visualisation:** Power BI
