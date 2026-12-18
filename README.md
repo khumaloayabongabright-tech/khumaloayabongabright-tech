@@ -50,4 +50,5 @@ An end-to-end analytics project using Python, SQL Server, and Power BI to analys
 ## Connect With Me
 
 - **GitHub:** [My GitHub Profile](https://github.com/khumaloayabongabright-tech)
+- **LinkedIn:** [Connect with me on LinkedIn](YOUR_LINKEDIN_PROFILE_URL)
 
